@@ -4,7 +4,7 @@ En esta wiki de GitHub se da respuesta a las cuestiones planteadas en el Checkpo
 
 ## 1. ¿Qué diferencia a Javascript de cualquier otro lenguaje de programación?
 
-<img src="./images/Javascript.jpg" alt="Lenguaje de programación Javascript" width="1200" height="500">
+![](https://github.com/jdominguez1065/Bottega-DevCamp/blob/main/Full%20Stack%20Developer/Checkpoint%207/EjercicioTeorico/images/Javascript.jpg)
 
 **Javascript** es un lenguaje de programación creado en 1995 por el programador estadounidense **Brendan Eich**. Este lenguaje de programación es único ya que puede ser **interpretado por los navegadores web** y se utiliza fundamentalmente para hacer que las páginas web sean interactivas y dinámicas. Constituye uno de los tres pilares del desarrollo web, junto con:
 
