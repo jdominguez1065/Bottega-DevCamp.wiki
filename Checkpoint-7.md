@@ -249,15 +249,13 @@ console.log(suma(5,8))
 
 Aunque existen algunos otros tipos de datos no primitivos, los aquí expuestos son los más utilizados y no se discutirá ningún otro. A modo de resumen, en la siguiente figura se muestra un esquema con los distintos tipos de datos de Javascript, tanto primitivos como no primitivos, en aras de facilitar su aprendizaje.
 
- <img src="./images/DataTypes.jpg" alt="Tipos de datos de Javascript" width="1200" height="500">
-
-
+![](https://github.com/jdominguez1065/Bottega-DevCamp/blob/main/Full%20Stack%20Developer/Checkpoint%207/EjercicioTeorico/images/DataTypes.jpg)
 
 ## 3. ¿Cuáles son las tres funciones de String en JS?
 
 Las **cadenas** o **strings** se utilizan para almacenar cadenas de texto. Estas se pueden representar de tres formas distintas: con comillas simples (`'`), comillas dobles (`"`) o backticks (`). Javascript provee muchas funciones útiles para trabajar y manipular cadenas. En la siguiente figura se muestran algunas de ellas, aunque hay muchas más.
 
- <img src="./images/StringMethods.jpg" alt="Funciones de strings" width="1200" height="500">
+![](https://github.com/jdominguez1065/Bottega-DevCamp/blob/main/Full%20Stack%20Developer/Checkpoint%207/EjercicioTeorico/images/StringMethods.jpg)
 
 A continuación se describirán de forma detallada algunas de la funciones predefinidas que tiene Javascript para trabajar con cadenas.
 
@@ -414,7 +412,7 @@ Existen muchas más funciones disponibles en Javascript para trabajar con cadena
 
 Una estructura condicional o de tipo **if** es una estructura que permite condicionar la ejecución de un bloque de código al cumplimiento de una o varias condiciones impuestas por el programador.  En la siguiente figura se puede ver un diagrama de flujo de esta estructura.
 
- <img src="./images/DiagramaFlujo.jpg" alt="Diagrama de flujo de la estructura condicional" width="1200" height="1200">
+![](https://github.com/jdominguez1065/Bottega-DevCamp/blob/main/Full%20Stack%20Developer/Checkpoint%207/EjercicioTeorico/images/DiagramaFlujo.jpg)
 
 De acuerdo a esta figura, se evalúa una condición. Si esta condición es verdadera o `true` se ejecuta el bloque de código. Si la condición no se cumple o es `false` puede ocurrir una de las siguientes cosas: se ignora el bloque de código, se ejecuta un bloque de código alternativo (`else`) o se evalúa otra condición (`else if`). 
 
@@ -515,7 +513,7 @@ se puede apreciar un ahorro de líneas de código cuando se usa el operador tern
 
 La siguiente figura resume la sintaxis y la funcionalidad de los operadores ternarios, para facilitar el estudio de los conceptos.
 
- <img src="./images/TernaryOperator.jpg" alt="Sintaxis y funcionalidad de los operadores ternarios" width="1200" height="500">
+![](https://github.com/jdominguez1065/Bottega-DevCamp/blob/main/Full%20Stack%20Developer/Checkpoint%207/EjercicioTeorico/images/TernaryOperator.jpg)
 
 ## 6. ¿Cuál es la diferencia entre una declaración de función y una expresión de función?
 
@@ -595,7 +593,7 @@ Las tres formas de crear una función no solo tienen diferencias sintácticas, s
 
 A modo de resumen, en la siguiente figura se muestran las distintas formas de crear una función de Javascript.
 
- <img src="./images/FunctionExpression.jpg" alt="Diferentes formas de crear una función de Javascript" width="1200" height="500">
+![](https://github.com/jdominguez1065/Bottega-DevCamp/blob/main/Full%20Stack%20Developer/Checkpoint%207/EjercicioTeorico/images/FunctionExpression.jpg)
 
 ## 7. ¿Qué es la palabra clave "this" en JS?
 
@@ -725,4 +723,4 @@ Este ejemplo ya se había utilizado antes con una declaración de función en ve
 
 A modo de resumen, en la siguiente figura se muestra el comportamiento de la palabra reservada `this` de Javascript en función del contexto en el que es utilizada.
 
-<img src="./images/this.jpg" alt="Comportamiento de la palabra this en función del contexto" width="1200" height="500">
+![](https://github.com/jdominguez1065/Bottega-DevCamp/blob/main/Full%20Stack%20Developer/Checkpoint%207/EjercicioTeorico/images/this.jpg)
